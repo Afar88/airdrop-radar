@@ -1,6 +1,6 @@
 # Airdrop Radar
 
-Updated 2026-11-28 16:10 UTC
+Updated 2026-11-29 16:15 UTC
 
 | Tag | Date | Campaign |
 | --- | --- | --- |
