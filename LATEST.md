@@ -1,14 +1,12 @@
 # Airdrop Radar
 
-Updated 2026-12-24 14:50 UTC
+Updated 2026-12-25 14:46 UTC
 
 | Tag | Date | Campaign |
 | --- | --- | --- |
 | 🟢 FREE | 2026-12-21 | [Word of the Day: Test Your Knowledge on “Multi-Asset Diversification” to Unlock BNB Rewards!](https://www.binance.com/en/support/announcement/detail/60289d5c650a4a4096e81b987004b86e) |
 | 🟢 FREE | 2026-12-22 | [Share Your Year in Review Story and Win From a 1,000 USDC Prize Pool!](https://www.binance.com/en/support/announcement/detail/d35396f2e2cf421fa2ed9df443c695c3) |
 | 🟡 CHEAP | 2026-12-23 | [Hold U in Any Binance Accounts to Earn Up to 2.0x the Base APR](https://www.binance.com/en/support/announcement/detail/c79d1adac88846b9b9c01f90d6288127) |
-| ⚪ OTHER | 2026-12-18 | [Binance Affiliate Exclusive: Win a Golf Experience at the Dubai Desert Classic 2027](https://www.binance.com/en/support/announcement/detail/9d49d33f4fdb4a319cd34b6e3ba5bebd) |
-| ⚪ OTHER | 2026-12-18 | [Monad (MON) Locked Products: Share 349.8 Million MON in APR Rewards](https://www.binance.com/en/support/announcement/detail/2ef96a97faf1409d8573226751d42998) |
 | ⚪ OTHER | 2026-12-21 | [USDT-to-USDC 1:1 (up to 15bps) Conversion, with 4% APR Locked Earn Rewards](https://www.binance.com/en/support/announcement/detail/b4cf18c4900e4b1ea5f7c5d24e0ee0a3) |
 | ⚪ OTHER | 2026-12-21 | [Binance Starter Pack: New Year Edition](https://www.binance.com/en/support/announcement/detail/4532679bfc30412285a2812d0d151895) |
 | ⚪ OTHER | 2026-12-22 | [2026 Binance Year in Review](https://www.binance.com/en/support/announcement/detail/a389d8eb421843158a8d39aef957e51d) |
